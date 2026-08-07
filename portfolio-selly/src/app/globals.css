@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased;
+  }
+
+  ::selection {
+    background-color: #1BBCB0;
+    color: white;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-6xl mx-auto px-4 md:px-8 lg:px-12;
+  }
+
+  .tag-chip {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-medium border border-brand-alabasterGrey bg-white text-brand-dimGrey;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-black text-white px-6 py-3 rounded-full font-display font-semibold text-sm hover:bg-brand-dimGrey transition-colors duration-200;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-brand-black text-brand-black px-6 py-3 rounded-full font-display font-semibold text-sm hover:bg-brand-black hover:text-white transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-brand-alabasterGrey shadow-sm transition-shadow duration-200;
+  }
+
+  .card-overflow {
+    @apply card overflow-hidden;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 text-sm font-body bg-brand-platinum border border-brand-alabasterGrey rounded-xl outline-none focus:border-accent-teal focus:ring-2 focus:ring-accent-teal/20 transition-all duration-200;
+  }
+}
+
+@layer utilities {
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+  .animate-delay-600 { animation-delay: 600ms; }
+
+  .opacity-0-init {
+    opacity: 0;
+    animation-fill-mode: forwards;
+  }
+}
